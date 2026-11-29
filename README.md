@@ -31,9 +31,9 @@ node cli/makefun.mjs grade-local --kit <kitdir> --bot . --driver process
 
 | Metric | Value |
 | --- | --- |
-| Net PnL | +$4.12 USDC |
-| Trades | 63 |
-| Max drawdown | 2.09% |
-| Return | +0.41% |
+| Net PnL | +$4.65 USDC |
+| Trades | 61 |
+| Max drawdown | 2.04% |
+| Return | +0.47% |
 
 For reference on the same window: buy-and-hold +$6.39 (1 trade, fails the 20-trade bar), rsi-bollinger −$41.12 (20 trades), ema-cross −$91.37 (55 trades).
